@@ -30,6 +30,9 @@ x2vx doesn't run in the background or watch the clipboard: Android doesn't let a
 > ⚠️ While you can download the APKs from GitHub directly, you should preferably use an F-Droid client or Obtainium so the app stays up-to-date on your device.
 > <br>APKをGitHubで直接ダウンロードできますが、デバイス上のアプリを最新の状態に保つために、F-Droid クライアントまたは Obtainium からインストールすることをお勧めします。
 
+[<img src="https://f-droid.org/badge/get-it-on.png"
+    alt="Get it on F-Droid"
+    height="80">](https://f-droid.org/packages/sh.unlimi.x2vx)
 [<img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png"
     alt="Get it on IzzyOnDroid"
     height="80">](https://apt.izzysoft.de/fdroid/index/apk/sh.unlimi.x2vx)
